@@ -3,7 +3,7 @@ SELECT username,password FROM VOLUNTEER
 		username = 'sarahj' AND
 		password = crypt('password123',password);
 
-/* PASSWORD MANANGEMENT AND VERIFICATION: Returns boolean if correct */
+/* PASSWORD MANAGEMENT AND VERIFICATION: Returns boolean if correct */
 -- Correct:
 SELECT 
     Username,

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/Site_Proper/Queries/InstantiateDatabase.sql" value="bd957921-3a74-4d77-b29e-61bd614cc101" />
+    <file url="file://$PROJECT_DIR$/Site_Proper/Queries/SamplePopulation_6-4-26.sql" value="742855fe-daf9-4d8f-8a7f-ac177483f194" />
+    <file url="file://$PROJECT_DIR$/Site_Proper/Queries/Test_Queries.sql" value="bd957921-3a74-4d77-b29e-61bd614cc101" />
+    <file url="file://$PROJECT_DIR$/Site_Proper/Queries/View_report_query.sql" value="742855fe-daf9-4d8f-8a7f-ac177483f194" />
+  </component>
+</project>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/742855fe-daf9-4d8f-8a7f-ac177483f194/Beginner.sql" dialect="PostgreSQL" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/bd957921-3a74-4d77-b29e-61bd614cc101/TEST_console.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/Site_Proper/Queries/NOTES.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/Site_Proper/Queries/SamplePopulation.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/Site_Proper/Queries/Test_Queries.sql" dialect="PostgreSQL" />
+    <file url="PROJECT" dialect="PostgreSQL" />
+  </component>
+</project>

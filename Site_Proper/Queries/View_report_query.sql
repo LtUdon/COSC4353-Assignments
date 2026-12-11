@@ -18,3 +18,5 @@ CREATE OR REPLACE VIEW reports AS
   SELECT *
   FROM vol_hist
   NATURAL JOIN event_info;
+
+SELECT * FROM reports;
